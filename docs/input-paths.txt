@@ -1,0 +1,73 @@
+scripts\analyze_g5_morphodynamic_stages.py:10: PROCESS = ROOT / 'outputs/channel_process_prior_v1/delft3d_48layer_process_prior.npz'
+scripts\analyze_g5_morphodynamic_stages.py:11: FLOW = ROOT / 'outputs/g5_morphodynamic_stages_v1/g5_48bin_transport_flow.npz'
+scripts\analyze_g5_morphodynamic_stages.py:12: GEOMETRY = ROOT / 'outputs/channel_system_reconstruction_v2/expanded_raw_facies.npz'
+scripts\analyze_g5_morphodynamic_stages.py:183: with (OUT / 'g5_process_bin_metrics.csv').open('w', encoding='utf-8-sig', newline='') as stream:
+scripts\analyze_g5_morphodynamic_stages.py:199: np.savez_compressed(OUT / 'g5_stage_pattern_library.npz', stage_boundaries=np.array(boundaries), stage_occurrence=np.array(stage_occurrence, np.float32), stage_deposition_m=np.array(stage_deposition, np.float32), stage_erosion_m=np.array(stage_erosion, np.float32), stage_net_bed_change_m=np.array(stage_net, np.float32), stage_preserved_deposition_m=np.array(stage_preserved, np.float32), chronological_active_bodies=active_bodies, chronological_skeletons=skeletons, chronological_support=scores.astype(np.float32), chronological_morph_time_days=morph_time.astype(np.float32), chronological_along_velocity=along, chronological_cross_velocity=across, inlines=geometry['inlines'], crosslines=geometry['crosslines'], process_mask=mask)
+scripts\analyze_g5_morphodynamic_stages.py:201: (OUT / 'g5_morphodynamic_stage_report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
+scripts\audit_C1_C3_mechanisms_20261105.py:7: SECTIONS = ROOT / 'C1-C3局部地震剖面对照_20261105/选线与坐标核对记录.json'
+scripts\audit_C1_C3_mechanisms_20261105.py:240: (OUT / '完整核查记录.json').write_text(json.dumps(report, ensure_ascii=False, indent=2, default=scalar), encoding='utf-8')
+scripts\audit_C1_C3_mechanisms_20261105.py:241: write_csv('各区实际样点.csv', point_rows)
+scripts\audit_C1_C3_mechanisms_20261105.py:242: write_csv('各样点六类支持度.csv', support_rows)
+scripts\audit_C1_C3_mechanisms_20261105.py:243: write_csv('各剖面变化区统计.csv', region_rows)
+scripts\audit_C1_C3_mechanisms_20261105.py:244: write_csv('原始评分变化逐项核对.csv', [dict(region=p['region'], **p['raw_score_change_identity']) for p in point_reports])
+scripts\audit_C1_C3_mechanisms_20261105.py:245: write_csv('C3直边界来源.csv', edge_runs)
+scripts\audit_C1_C3_mechanisms_20261105.py:249: write_csv('C3二维斑块三维追踪.csv', patchrows)
+scripts\audit_C1_C3_mechanisms_20261105.py:250: write_csv('C2单体素连接位置.csv', bridges)
+scripts\build_channel_body_ablation_20261111.py:11: SOURCES = {'network': MAIN / 'network_full_softmax_volume.npz', 'fusion': MAIN / 'process_fused_volume.npz', 'attributes': ROOT / 'outputs/channel_seismic_attributes_v1/channel_stratigraphic_seismic_attributes.npz', 'process': ROOT / 'outputs/channel_process_prior_v1/delft3d_48layer_process_prior.npz', 'candidates': ROOT / '河道体融合前后对比_20261103/河道体候选与坐标.npz', 'report': ROOT / '河道体融合前后对比_20261103/计算与方法报告.json', 'projections': ROOT / '候选水道平面九宫格_20261104/二维投影掩膜与实际坐标.npz', 'audit': ROOT / '候选水道平面九宫格_20261104/核查记录.json'}
+scripts\build_channel_body_ablation_20261111.py:120: csv_write('三维体素消融统计.csv', voxel_rows)
+scripts\build_channel_body_ablation_20261111.py:121: csv_write('三个窗口投影消融统计.csv', window_rows)
+scripts\build_channel_body_ablation_20261111.py:122: np.savez_compressed(OUT / '四组候选体与投影掩膜.npz', **geo, **{key + '_body': value for key, value in bodies.items()}, **{f'window{w}_{key}': p for w, row in maps.items() for key, p in row.items()})
+scripts\build_channel_body_ablation_20261111.py:126: (OUT / '计算与核查记录.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
+scripts\build_delft3d_temporal_process_prior.py:7: NETCDF = Path('F:\\delftmoni\\trim-G5.nc')
+scripts\build_delft3d_temporal_process_prior.py:8: REGISTRATION = ROOT / 'outputs/channel_registration_v1/delft3d_registered_to_down2_channel.npz'
+scripts\build_delft3d_temporal_process_prior.py:9: TARGET_VOLUME = ROOT / 'outputs/paper_channel_3d_v1/channel_internal_six_facies_volume.npz'
+scripts\build_delft3d_temporal_process_prior.py:140: output_npz = OUTPUT_DIR / 'delft3d_48layer_process_prior.npz'
+scripts\build_voxel_channel_bodies_20261103.py:9: FILES = {'network': MAIN / 'full_volume/network_full_softmax_volume.npz', 'fusion': MAIN / 'full_volume/process_fused_volume.npz', 'attributes': ROOT / 'outputs/channel_seismic_attributes_v1/channel_stratigraphic_seismic_attributes.npz', 'process': ROOT / 'outputs/channel_process_prior_v1/delft3d_48layer_process_prior.npz', 'sites': MAIN / 'channel_revision_metrics.json'}
+scripts\build_voxel_channel_bodies_20261103.py:102: csv_out('阈值敏感性.csv', sensitivity)
+scripts\build_voxel_channel_bodies_20261103.py:103: csv_out('融合前三维连通体.csv', r0)
+scripts\build_voxel_channel_bodies_20261103.py:104: csv_out('融合后三维连通体.csv', r1)
+scripts\build_voxel_channel_bodies_20261103.py:105: np.savez_compressed(OUT / '河道体候选与坐标.npz', **m, before_body=b0, after_body=b1, before_component_ids=c0, after_component_ids=c1, before_score=s0.astype(np.float16), after_score=s1.astype(np.float16))
+scripts\extract_delft3d_channel_prior.py:6: SOURCE = Path('F:\\delftmoni\\trim-G5.nc')
+scripts\extract_delft3d_channel_prior.py:79: output_npz = OUTPUT_DIR / 'delft3d_g5_final_process_fields.npz'
+scripts\extract_g5_48bin_flow.py:10: SOURCE = Path('F:\\delftmoni\\trim-G5.nc')
+scripts\extract_g5_48bin_flow.py:11: REGISTRATION = ROOT / 'outputs/channel_registration_v1/delft3d_registered_to_down2_channel.npz'
+scripts\extract_g5_48bin_flow.py:76: output = OUT / 'g5_48bin_transport_flow.npz'
+scripts\extract_g5_48bin_flow.py:79: (OUT / 'g5_48bin_transport_flow_report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
+scripts\extract_seismic_attributes_in_channel.py:8: MODEL = ROOT / 'outputs/channel_facies_integrated_v1/channel_facies_integrated_volume.npz'
+scripts\extract_seismic_attributes_in_channel.py:81: output_npz = OUTPUT / 'channel_stratigraphic_seismic_attributes.npz'
+scripts\plot_channel_window_plan_comparison_20261104.py:9: INPUTS = {'candidates': ROOT / '河道体融合前后对比_20261103/河道体候选与坐标.npz', 'extraction_report': ROOT / '河道体融合前后对比_20261103/计算与方法报告.json', 'extraction_script': ROOT / 'scripts/build_voxel_channel_bodies_20261103.py', 'network': MAIN / 'full_volume/network_full_softmax_volume.npz', 'fusion': MAIN / 'full_volume/process_fused_volume.npz', 'attributes': ROOT / 'outputs/channel_seismic_attributes_v1/channel_stratigraphic_seismic_attributes.npz', 'process': ROOT / 'outputs/channel_process_prior_v1/delft3d_48layer_process_prior.npz', 'sites': MAIN / 'channel_revision_metrics.json', 'seismic': Path('E:/model/data/seismic')}
+scripts\plot_channel_window_plan_comparison_20261104.py:154: csv_out('各窗口二维面积与差异统计.csv', rows)
+scripts\plot_channel_window_plan_comparison_20261104.py:231: csv_out('C1-C3局部核查位置坐标.csv', [b['record'] for b in out])
+scripts\plot_fusion_point_example_20261104.py:8: FILES = {**body.FILES, 'candidates': ROOT / '河道体融合前后对比_20261103/河道体候选与坐标.npz', 'extraction_report': ROOT / '河道体融合前后对比_20261103/计算与方法报告.json', 'registration': ROOT / 'outputs/channel_registration_v1/delft3d_registered_to_down2_channel.npz', 'C_boxes': ROOT / '候选水道平面九宫格_20261104/C1-C3局部核查位置坐标.csv', 'prior_code': ROOT / 'scripts/fuse_six_facies_with_process_prior.py', 'fusion_code': ROOT / 'scripts/rebuild_corrected_fusion_and_figures.py', 'body_code': ROOT / 'scripts/build_voxel_channel_bodies_20261103.py', 'process_code': ROOT / 'scripts/build_delft3d_temporal_process_prior.py'}
+scripts\rebuild_corrected_fusion_and_figures.py:47: write_json(destination.parent / 'corrected_fusion_report.json', report)
+scripts\register_delft3d_to_target_channel.py:7: SOURCE = ROOT / 'outputs/delft3d_g5_inspection/delft3d_g5_final_process_fields.npz'
+scripts\register_delft3d_to_target_channel.py:8: TARGET = ROOT / 'outputs/paper_channel_3d_v1/channel_internal_six_facies_volume.npz'
+scripts\register_delft3d_to_target_channel.py:113: output_npz = OUTPUT_DIR / 'delft3d_registered_to_down2_channel.npz'
+scripts\register_delft3d_to_target_channel.py:116: metadata_path = OUTPUT_DIR / 'registration_report.json'
+scripts\run_final.py:15: frozen=json.loads((s.TRAIN/'frozen_selection.json').read_text(encoding='utf-8'))
+scripts\run_final.py:24: pre=load(folder/'network_full_softmax_volume.npz')
+scripts\run_final.py:25: model,report=f.fuse_volume(pre,load(ROOT/'outputs/channel_process_prior_v1/delft3d_48layer_process_prior.npz'),load(ROOT/'outputs/channel_registration_v1/delft3d_registered_to_down2_channel.npz'),folder/'process_fused_volume.npz')
+scripts\run_final.py:26: write(folder/'fusion_report.json',report);write(folder/'volume_checks.json',f.verify_corrected_volumes(pre,model));return
+scripts\run_final.py:29: b.OUT.mkdir(parents=True,exist_ok=True);_,_,report=b.compute();write(b.OUT/'计算与方法报告.json',report);return
+scripts\run_final.py:39: np.savez_compressed(p.OUT/'二维投影掩膜与实际坐标.npz',**arrays)
+scripts\run_final.py:40: write(p.OUT/'核查记录.json',dict(input_sha256={k:p.sha(v) for k,v in p.INPUTS.items() if k!='seismic'},coordinates=coord,validity=vr,windows=[p['stats'] for p in panels]));return
+scripts\run_native_patch_recovery.py:76: np.savez_compressed(directory / f"Inline_{sample['inline']}.npz", prediction=probability.argmax(0).astype(np.uint8) + 1, target=sample['canonical'], crosslines=sample['crosslines'], times_ms=sample['times_ms'], split=np.array(sample['split']), probabilities=probability.astype(np.float16))
+scripts\run_native_patch_recovery.py:82: if (directory / 'result.json').exists():
+scripts\run_native_patch_recovery.py:83: return read(directory / 'result.json')
+scripts\run_native_patch_recovery.py:84: if (directory / 'history.json').exists():
+scripts\run_native_patch_recovery.py:135: write(directory / 'history.json', history)
+scripts\run_native_patch_recovery.py:136: write(output / 'status.json', dict(status='training', run=name, epoch=epoch, best_epoch=best_epoch))
+scripts\run_native_patch_recovery.py:144: write(directory / 'result.json', result)
+scripts\switch_paper_main_labeme3_20261020.py:15: GEOMETRY = ROOT / 'outputs/corrected_retraining_v1/new_full_volume/corrected_network_full_softmax_volume.npz'
+scripts\switch_paper_main_labeme3_20261020.py:33: destination = PRODUCT / 'network_full_softmax_volume.npz'
+scripts\switch_paper_main_labeme3_20261020.py:41: progpath = PRODUCT / 'inference_progress.json'
+scripts\switch_paper_main_labeme3_20261020.py:52: volume = RegularSegyVolume('E:/model/data/seismic')
+scripts\switch_paper_main_labeme3_20261020.py:53: clip = json.loads((ROOT / 'outputs/corrected_retraining_v1/calibration.json').read_text())['amplitude_clip']
+scripts\switch_paper_main_labeme3_20261020.py:54: config = json.loads((ROOT / 'configs/retrain_labeme3_u5_20261019.json').read_text())
+scripts\switch_paper_main_labeme3_20261020.py:66: cached = TRAIN / 'selected_predictions' / f'Inline_{center}.npz'
+scripts\train_final.py:12: cfg=core.read(ROOT/'configs/retrain_labeme3_u5_20261019.json')
+scripts\train_final.py:14: if (out/'frozen_selection.json').exists():
+scripts\train_final.py:20: clip=core.read(ROOT/'outputs/corrected_retraining_v1/calibration.json')['amplitude_clip']
+scripts\train_final.py:27: core.write(out/'data_audit.json',dict(**audit,training_native_counts=counts.tolist(),class_weights=weights.tolist(),amplitude_clip=clip))
+scripts\train_final.py:33: core.write(out/'frozen_selection.json',dict(selected=chosen,candidates=candidates,checkpoint_sha256={p:core.digest(p) for p in chosen['members']},historical_diagnostic_evaluated_at_freeze=False))
+scripts\train_final.py:40: core.write(out/'final_evaluation.json',results)

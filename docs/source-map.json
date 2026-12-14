@@ -1,0 +1,487 @@
+[
+  {
+    "file": "scripts\\run_native_patch_recovery.py",
+    "source_sha256": "79b07ffe8dfc5dc55309fb85895ebf7cb21f97b199188713a56a2b23d9dd5341",
+    "retained_symbols": [
+      "annotations",
+      "hashlib",
+      "json",
+      "Path",
+      "time",
+      "np",
+      "torch",
+      "canonical_metrics",
+      "network_target",
+      "multiclass_dice_loss",
+      "build_model",
+      "BalancedNativeSampler",
+      "predict_native",
+      "MixedNativeSampler",
+      "seed_everything",
+      "read",
+      "write",
+      "digest",
+      "load_samples",
+      "matrix_for",
+      "infer",
+      "evaluate_probabilities",
+      "load_model",
+      "save_predictions",
+      "train_run",
+      "mean_predictions"
+    ]
+  },
+  {
+    "file": "src\\channel_interpretation\\corrected_training.py",
+    "source_sha256": "e0eb5150ec88272e32838e1f8897f094707c64bae47164efde7388586ac5d63c",
+    "retained_symbols": [
+      "annotations",
+      "np",
+      "network_target",
+      "audit_unique_splits",
+      "canonical_metrics",
+      "logarithmic_support_pool",
+      "normalized_support_entropy"
+    ]
+  },
+  {
+    "file": "src\\channel_interpretation\\runtime.py",
+    "source_sha256": "d39a28d7b4381acc9ab5a5d166341da47bb76be3547e5959f5892572afe683cd",
+    "retained_symbols": [
+      "annotations",
+      "random",
+      "require_torch",
+      "seed_everything"
+    ]
+  },
+  {
+    "file": "src\\channel_interpretation\\mixed_native_sampler.py",
+    "source_sha256": "c7b990419e10c441dea9bf8b3c69755df790387cac3df0f81898af83c767d851",
+    "retained_symbols": [
+      "np",
+      "BalancedNativeSampler",
+      "pad_native",
+      "window_starts",
+      "MixedNativeSampler"
+    ]
+  },
+  {
+    "file": "src\\channel_interpretation\\native_patches.py",
+    "source_sha256": "4e5eeb5b84e3cf1b011bb84c5ab1c78fe9112af432d14a94047082b0004eb91f",
+    "retained_symbols": [
+      "annotations",
+      "np",
+      "window_starts",
+      "pad_native",
+      "BalancedNativeSampler",
+      "predict_native"
+    ]
+  },
+  {
+    "file": "src\\channel_interpretation\\model.py",
+    "source_sha256": "885ce0847df4c5db0d5714d860d82f9007f678bf868e157fe6cd19db6ba8bd06",
+    "retained_symbols": [
+      "annotations",
+      "_torch_modules",
+      "_normalization_layer",
+      "ConvBlock",
+      "DecoderBlock",
+      "MultiTaskUNet",
+      "build_model"
+    ]
+  },
+  {
+    "file": "src\\channel_interpretation\\losses.py",
+    "source_sha256": "d71e25f38658755f44ee6e981dcb5d7fab30b0b44439ef1870910ff30be101a6",
+    "retained_symbols": [
+      "annotations",
+      "_torch",
+      "multiclass_dice_loss"
+    ]
+  },
+  {
+    "file": "scripts\\switch_paper_main_labeme3_20261020.py",
+    "source_sha256": "188256aed59c0169ca12df60c421260314498fe94fcd2107056de66d37c2e8c2",
+    "retained_symbols": [
+      "Path",
+      "lru_cache",
+      "json",
+      "time",
+      "hashlib",
+      "ROOT",
+      "np",
+      "torch",
+      "cv2",
+      "native",
+      "predict_native",
+      "RegularSegyVolume",
+      "rev",
+      "TRAIN",
+      "OUT",
+      "PRODUCT",
+      "GEOMETRY",
+      "write",
+      "sha",
+      "geometry",
+      "predict"
+    ]
+  },
+  {
+    "file": "src\\channel_interpretation\\segy.py",
+    "source_sha256": "6aba22cbd47d7560f2f3ede4709e6f67240b226096757ecde7235dafaac6048b",
+    "retained_symbols": [
+      "annotations",
+      "dataclass",
+      "Path",
+      "struct",
+      "np",
+      "FORMAT_BYTES",
+      "SegyGeometry",
+      "InlineSection",
+      "RegularSegyVolume"
+    ]
+  },
+  {
+    "file": "scripts\\revise_channel_paper_figures.py",
+    "source_sha256": "825e3a3f08737048f9db13387b0110e0671879aff819fd1392a1244c8e0692f3",
+    "retained_symbols": [
+      "annotations",
+      "np",
+      "load_npz"
+    ]
+  },
+  {
+    "file": "scripts\\rebuild_corrected_fusion_and_figures.py",
+    "source_sha256": "cc730fd0a8a8d00502a0f79db30dc2702a9b010cc6abc42335c65a1816fad15c",
+    "retained_symbols": [
+      "annotations",
+      "np",
+      "logarithmic_support_pool",
+      "normalized_support_entropy",
+      "class_process_prior",
+      "write_json",
+      "fuse_volume",
+      "verify_corrected_volumes"
+    ]
+  },
+  {
+    "file": "scripts\\retrain_corrected_raw_facies.py",
+    "source_sha256": "3203864f8784893cf9954382768986bec132a4af964cab2a411142aa4d3a32fc",
+    "retained_symbols": [
+      "annotations",
+      "hashlib",
+      "json",
+      "Path",
+      "write_json",
+      "digest"
+    ]
+  },
+  {
+    "file": "scripts\\fuse_six_facies_with_process_prior.py",
+    "source_sha256": "58e880fc285a3a250b3a1d43b968e8bb681c9480aa34eeeb78aee082c866d7bb",
+    "retained_symbols": [
+      "annotations",
+      "cv2",
+      "np",
+      "robust01",
+      "class_process_prior"
+    ]
+  },
+  {
+    "file": "scripts\\extract_delft3d_channel_prior.py",
+    "source_sha256": "6dff11504439f27917a2341bcfa2ae8dc1a96f666620b424bd42fc6710e4f853",
+    "retained_symbols": [
+      "annotations",
+      "Path",
+      "cv2",
+      "np",
+      "Dataset",
+      "chartostring",
+      "num2date",
+      "SOURCE",
+      "OUTPUT_DIR",
+      "as_float",
+      "robust01",
+      "masked_smooth",
+      "center_staggered_velocity",
+      "main"
+    ]
+  },
+  {
+    "file": "scripts\\register_delft3d_to_target_channel.py",
+    "source_sha256": "c7270ae16ca41cc39191e0c387dc83fcaa8fa1dc036aa3fc49a145466edecfe1",
+    "retained_symbols": [
+      "annotations",
+      "json",
+      "Path",
+      "np",
+      "cKDTree",
+      "ROOT",
+      "SOURCE",
+      "TARGET",
+      "OUTPUT_DIR",
+      "SOURCE_CENTERLINE_KM",
+      "SOURCE_HALF_WIDTH_KM",
+      "normalized_distance",
+      "resample_polyline",
+      "target_channel_coordinates",
+      "build_curvilinear_lookup",
+      "idw_sample",
+      "main"
+    ]
+  },
+  {
+    "file": "scripts\\build_delft3d_temporal_process_prior.py",
+    "source_sha256": "3a065713336506fe99d41d12c57496b4c362e99fdf05cb15b6cdcd56e9703200",
+    "retained_symbols": [
+      "annotations",
+      "Path",
+      "np",
+      "Dataset",
+      "cKDTree",
+      "ROOT",
+      "NETCDF",
+      "REGISTRATION",
+      "TARGET_VOLUME",
+      "OUTPUT_DIR",
+      "N_LAYERS",
+      "as_float",
+      "robust01",
+      "build_lookup",
+      "sample_vector",
+      "preserve_deposition",
+      "to_target_volume",
+      "main"
+    ]
+  },
+  {
+    "file": "scripts\\extract_g5_48bin_flow.py",
+    "source_sha256": "21bdcc04df8d1db1e785491ae8f747530ff239f99c1dda8403a1043a630a5d1b",
+    "retained_symbols": [
+      "annotations",
+      "Path",
+      "json",
+      "np",
+      "Dataset",
+      "cKDTree",
+      "staggered_velocity_to_cartesian",
+      "SOURCE_CENTERLINE_KM",
+      "resample_polyline",
+      "ROOT",
+      "SOURCE",
+      "REGISTRATION",
+      "OUT",
+      "N_BINS",
+      "TIME_STRIDE",
+      "as_float",
+      "main"
+    ]
+  },
+  {
+    "file": "src\\channel_interpretation\\paper_metrics.py",
+    "source_sha256": "3ae4f0748ef99fce3b1b04970465884595c808ff56c7a31e47edebbb1e68a11f",
+    "retained_symbols": [
+      "annotations",
+      "np",
+      "staggered_velocity_to_cartesian"
+    ]
+  },
+  {
+    "file": "scripts\\analyze_g5_morphodynamic_stages.py",
+    "source_sha256": "8fd8acb37de06496ea6ba017e8d6bcb2d1dc043847f01d48b7e7517518a83fd0",
+    "retained_symbols": [
+      "annotations",
+      "Path",
+      "csv",
+      "json",
+      "np",
+      "ndi",
+      "ROOT",
+      "display_coordinates",
+      "load",
+      "morphological_skeleton",
+      "prune_short_terminal_branches",
+      "PROCESS",
+      "FLOW",
+      "GEOMETRY",
+      "OUT",
+      "chronological",
+      "junction_count",
+      "robust_z",
+      "segment_cost",
+      "penalised_segmentation",
+      "descriptive_name",
+      "main"
+    ]
+  },
+  {
+    "file": "scripts\\build_joint_multichannel_geobodies.py",
+    "source_sha256": "dd4a65b8181e42471b326b0772fe95201cdfe25336184bc37bed40b1ec5e944e",
+    "retained_symbols": [
+      "annotations",
+      "Path",
+      "np",
+      "load",
+      "display_coordinates"
+    ]
+  },
+  {
+    "file": "src\\channel_interpretation\\channel_network.py",
+    "source_sha256": "5bdb7a4954c11506ae5ebf8ff2aafff6b739dabe63cf82c689a27f70e1f3d08c",
+    "retained_symbols": [
+      "annotations",
+      "np",
+      "ndimage",
+      "EIGHT",
+      "morphological_skeleton",
+      "_degree",
+      "prune_short_terminal_branches"
+    ]
+  },
+  {
+    "file": "scripts\\extract_seismic_attributes_in_channel.py",
+    "source_sha256": "ce53a583e32e2b651c50845a2ef56d5bc9b8cd4d5ee9cea5791603eab966ec37",
+    "retained_symbols": [
+      "annotations",
+      "Path",
+      "np",
+      "gaussian_filter",
+      "map_coordinates",
+      "uniform_filter",
+      "hilbert",
+      "ROOT",
+      "SEGY",
+      "MODEL",
+      "OUTPUT",
+      "RegularSegyVolume",
+      "masked_filter",
+      "robust01",
+      "main"
+    ]
+  },
+  {
+    "file": "scripts\\build_voxel_channel_bodies_20261103.py",
+    "source_sha256": "58cc2c81084e470452239adb241213cdf4b68a3d63fcc12fd52e6a71120de7cf",
+    "retained_symbols": [
+      "Path",
+      "json",
+      "csv",
+      "ROOT",
+      "np",
+      "ndi",
+      "masked_joint_gaussian",
+      "normalize_layers",
+      "OUT",
+      "MAIN",
+      "FILES",
+      "load",
+      "csv_out",
+      "shared_normalize",
+      "extract",
+      "compute"
+    ]
+  },
+  {
+    "file": "src\\channel_interpretation\\joint_channel_tracking.py",
+    "source_sha256": "d0544fce9f9ac6c524b3932af820863e0c6b132bb9794a788600771220f4e689",
+    "retained_symbols": [
+      "annotations",
+      "np",
+      "ndimage",
+      "normalize_layers",
+      "masked_joint_gaussian"
+    ]
+  },
+  {
+    "file": "scripts\\plot_channel_window_plan_comparison_20261104.py",
+    "source_sha256": "2bdf160cd41ebbeb1b874e972508fbbdf897f663068d159e3d5f432a6ca0db90",
+    "retained_symbols": [
+      "Path",
+      "json",
+      "csv",
+      "struct",
+      "ROOT",
+      "np",
+      "ndi",
+      "RegularSegyVolume",
+      "OUT",
+      "MAIN",
+      "INPUTS",
+      "WINDOWS",
+      "csv_out",
+      "edges",
+      "verify_coordinates",
+      "audit_inputs",
+      "project",
+      "select_boxes"
+    ]
+  },
+  {
+    "file": "scripts\\build_channel_body_ablation_20261111.py",
+    "source_sha256": "49ab01b18556a87c8dc19fc12b89e3d4fbd0736f287256840e200cd9ed602b64",
+    "retained_symbols": [
+      "Path",
+      "csv",
+      "hashlib",
+      "json",
+      "ROOT",
+      "np",
+      "extract",
+      "shared_normalize",
+      "masked_joint_gaussian",
+      "normalize_layers",
+      "OUT",
+      "MAIN",
+      "SOURCES",
+      "NAMES",
+      "WINDOWS",
+      "FORMULAS",
+      "digest",
+      "csv_write",
+      "load",
+      "iou",
+      "calculate"
+    ]
+  },
+  {
+    "file": "scripts\\audit_C1_C3_mechanisms_20261105.py",
+    "source_sha256": "a2687aa7dfb8b30263276e4a72d508c70e05ff6692a867cac3efb9e2bc616d7a",
+    "retained_symbols": [
+      "json",
+      "csv",
+      "np",
+      "ndi",
+      "s",
+      "ROOT",
+      "OUT",
+      "SECTIONS",
+      "scalar",
+      "write_csv",
+      "stats",
+      "main"
+    ]
+  },
+  {
+    "file": "scripts\\plot_fusion_point_example_20261104.py",
+    "source_sha256": "76e97bf71f1da98cf765164738102646063d40e344aae1cc6377d163163ffb54",
+    "retained_symbols": [
+      "Path",
+      "sys",
+      "json",
+      "hashlib",
+      "ROOT",
+      "np",
+      "body",
+      "class_process_prior",
+      "normalize_layers",
+      "masked_joint_gaussian",
+      "FILES",
+      "PROC",
+      "CN",
+      "load",
+      "sha",
+      "capture_prior",
+      "reproduce_candidates"
+    ]
+  }
+]

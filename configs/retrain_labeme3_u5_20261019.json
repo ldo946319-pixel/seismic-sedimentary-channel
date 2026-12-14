@@ -1,0 +1,44 @@
+{
+  "manifest": "outputs/section_coordinate_calibration_v9_labeme3/unique_physical_section_targets_manifest.csv",
+  "annotation_report": "outputs/section_coordinate_calibration_v9_labeme3/section_coordinate_calibration_report.json",
+  "output": "outputs/retrain_labeme3_u5_20261019",
+  "segy": "E:/model/data/seismic",
+  "offsets": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "model": {
+    "in_channels": 5,
+    "num_unit_classes": 6,
+    "num_boundary_classes": 3,
+    "base_channels": 8
+  },
+  "seeds": [
+    20260918,
+    20261015
+  ],
+  "patch_width": 256,
+  "inference_stride": 128,
+  "batch_size": 4,
+  "patches_per_epoch": 48,
+  "maximum_epochs": 60,
+  "minimum_epochs": 30,
+  "evaluation_interval": 3,
+  "early_stopping_patience_epochs": 18,
+  "torch_threads": 4,
+  "variants": [
+    {
+      "name": "BN_mixed_U5_added",
+      "normalization": "batch",
+      "sampler": "mixed",
+      "augment": true,
+      "dropout": 0.2,
+      "learning_rate": 0.0007,
+      "weight_decay": 0.0005
+    }
+  ],
+  "candidate_selection": "Highest unchanged seven-section validation six-class Macro-F1 among the two new seeded runs and their equal-weight ensemble. Tie by validation accuracy. Freeze before historical Inline4601 evaluation. The fixed prior model remains a reference and is not selected using diagnostic information."
+}

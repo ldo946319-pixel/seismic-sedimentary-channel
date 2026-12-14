@@ -1,0 +1,178 @@
+[
+  {
+    "path": ".gitignore",
+    "sha256": "c276cd27c712397ffb33bc66146af3669dc3fc3b79f056c49a77f2ba1079b4fd"
+  },
+  {
+    "path": "pyproject.toml",
+    "sha256": "f73ecacee6e0d0aad9dd2e2ffd93a13cd1b279b04ca067b0daa2dc921215db06"
+  },
+  {
+    "path": "README.md",
+    "sha256": "c2fde2927c81ce3c976cf63cc4fd2e6c4c7b4be7a4f70fa78aaebf1fc799472f"
+  },
+  {
+    "path": "requirements.txt",
+    "sha256": "a18ddb7a580eba5c7940bcce5a0a7a97b45633784734dde00a3f69dc4fc99e2e"
+  },
+  {
+    "path": "configs/retrain_labeme3_u5_20261019.json",
+    "sha256": "e35d5021299bf5014f5a8a6ca92ee73210e23ff726765dc511dd1d8806c5c311"
+  },
+  {
+    "path": "docs/input-paths.txt",
+    "sha256": "3b850fac940a61cfea2cbd60795e0badf97b0dcb2398cc0af4b752f3de7de53e"
+  },
+  {
+    "path": "docs/source-map.json",
+    "sha256": "54db1f20e9025b762a699fd927df30270c8e578b2a07971aecbef3c691f906ea"
+  },
+  {
+    "path": "docs/validation.md",
+    "sha256": "99c019222991506645a8168df3ab30f30423296fb841f596448098d55439e64b"
+  },
+  {
+    "path": "examples/quick_test.py",
+    "sha256": "0df7791ad9614b43dc5958fe82b98d077a1c3118d7c4383e3b497160a06071be"
+  },
+  {
+    "path": "scripts/analyze_g5_morphodynamic_stages.py",
+    "sha256": "42b8e6c111b795f783ddcdf776c6a4022810d3212760693997ff18d2caed2839"
+  },
+  {
+    "path": "scripts/audit_C1_C3_mechanisms_20261105.py",
+    "sha256": "d389914db6c4e3ed56f28df9aa8f6e1bdc8b50d4b6b35203d3e0c809180e028a"
+  },
+  {
+    "path": "scripts/build_channel_body_ablation_20261111.py",
+    "sha256": "f15f640c598c904d1c7637763565290b1a057a63dbba5de5c18159c5f6e45244"
+  },
+  {
+    "path": "scripts/build_delft3d_temporal_process_prior.py",
+    "sha256": "42f7a82de1f72cfb698061a56b41fc7ac7259771fc9e2e768b0229aafc306e15"
+  },
+  {
+    "path": "scripts/build_joint_multichannel_geobodies.py",
+    "sha256": "daeed677728e477d1c45857222aac9b64a1bafc1cc6bcdfdc9f14c60d143d193"
+  },
+  {
+    "path": "scripts/build_voxel_channel_bodies_20261103.py",
+    "sha256": "ad9d104b924433d9ab348797af8bc232cb627f1fc027e1e206ea7c001aa53ea2"
+  },
+  {
+    "path": "scripts/extract_delft3d_channel_prior.py",
+    "sha256": "ababfab4848b9a8d1517c1fb5a99a8330ae6ac4126d838127130ab6884b96c5c"
+  },
+  {
+    "path": "scripts/extract_g5_48bin_flow.py",
+    "sha256": "5219c252012a1ad47c65183c1613d9671813683a82b41687a69d5b1ac59140ff"
+  },
+  {
+    "path": "scripts/extract_seismic_attributes_in_channel.py",
+    "sha256": "bb9c653c05e9ad9923fdfa086bfff89c5f671634cfd565385b4db731b2848bfa"
+  },
+  {
+    "path": "scripts/fuse_six_facies_with_process_prior.py",
+    "sha256": "14749ff455220d3a860057ca474dcb8d8251ae49779ded0c428a0699503efcbc"
+  },
+  {
+    "path": "scripts/plot_channel_window_plan_comparison_20261104.py",
+    "sha256": "8f38fcee8c56f4a075af4e85974aeb85ff4f8858b7c4788257223e737f307d0a"
+  },
+  {
+    "path": "scripts/plot_fusion_point_example_20261104.py",
+    "sha256": "eee2fd94e5289d288dce115c6780b546bdf02e7e0a4691f7d4df414149760207"
+  },
+  {
+    "path": "scripts/rebuild_corrected_fusion_and_figures.py",
+    "sha256": "8e9dc4408e708b91652031f7abb922cebe8ad8dcedfe59773a505945cefd776b"
+  },
+  {
+    "path": "scripts/register_delft3d_to_target_channel.py",
+    "sha256": "82f9c3591aba4c35caefa66de8b40bffc97899f0ca7cfafebe134a51c9b418e7"
+  },
+  {
+    "path": "scripts/retrain_corrected_raw_facies.py",
+    "sha256": "b4a62c79bd1685129e6469c9587e2134ec89068a4a45cfc6fb08c6c258fea06f"
+  },
+  {
+    "path": "scripts/revise_channel_paper_figures.py",
+    "sha256": "e1039007b4c1459c58fe16d232523f93c133a104edcd1c8cb598a2d56b1cc824"
+  },
+  {
+    "path": "scripts/run_final.py",
+    "sha256": "1d9072239e97c73d2a0f6458d9a7da9723e74f6378ee8238086404ba4f7588e4"
+  },
+  {
+    "path": "scripts/run_native_patch_recovery.py",
+    "sha256": "3331e7d919bcab828d08c11f399043efe7662f08a8404ed80b45770aa825012c"
+  },
+  {
+    "path": "scripts/switch_paper_main_labeme3_20261020.py",
+    "sha256": "b30aa9996e7ae504249f9cb2e8a6db66f99cdf15fe781bd4a498ce0e77775610"
+  },
+  {
+    "path": "scripts/train_final.py",
+    "sha256": "6262779c0fa9a29b01652ba6809d83a9e20496a5f4afcfe0ca908aec077d2875"
+  },
+  {
+    "path": "src/channel_interpretation/channel_network.py",
+    "sha256": "7b243a12cea25510fbd83fee72a3e6715aa16c8b2934b1f3bbf9b564ce6a3e2a"
+  },
+  {
+    "path": "src/channel_interpretation/corrected_training.py",
+    "sha256": "a83a11ab80bfde63d1d4f77bcbf80499cf74f2980cd28c66ed26ce83c3a15e8b"
+  },
+  {
+    "path": "src/channel_interpretation/joint_channel_tracking.py",
+    "sha256": "b8a5cce797b8bc04fbe476a65d7dfc5cdc6ff6264ebb4a33bb9a5f6914c75da7"
+  },
+  {
+    "path": "src/channel_interpretation/losses.py",
+    "sha256": "acf7a46899d3b8a86526aff2c5dfc052986ba2e2ca1c5ead3eb8accd5f856735"
+  },
+  {
+    "path": "src/channel_interpretation/mixed_native_sampler.py",
+    "sha256": "b68e470295c147ba3b1de2b610a9543992a0ae704889a604a7ca976961a31cc8"
+  },
+  {
+    "path": "src/channel_interpretation/model.py",
+    "sha256": "885ce0847df4c5db0d5714d860d82f9007f678bf868e157fe6cd19db6ba8bd06"
+  },
+  {
+    "path": "src/channel_interpretation/native_patches.py",
+    "sha256": "2a88eebce01c02863b61901d25745a16834d738f53b9df5e7d02bb703e9ccb93"
+  },
+  {
+    "path": "src/channel_interpretation/paper_metrics.py",
+    "sha256": "0f299132e3b29ee67fc3d7bf2b72ce01bcfb37e9ee714defba25a406fedca8ff"
+  },
+  {
+    "path": "src/channel_interpretation/runtime.py",
+    "sha256": "8819fbf6b2ed92b66cffec568c8f7de9c3709f21f0a58def4a587523bfc4fd81"
+  },
+  {
+    "path": "src/channel_interpretation/segy.py",
+    "sha256": "a70d778eb2ab033551dc1cc1b7a57baa536742e5a910a36b2600b2793069e18c"
+  },
+  {
+    "path": "src/channel_interpretation/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "tests/test_final_imports.py",
+    "sha256": "c10971855adb6076f2cf18e61aa8d06af4dc5a0287bbbd4dfedecaa1186f9ade"
+  },
+  {
+    "path": "tests/test_model_smoke.py",
+    "sha256": "a5b81686853a6f070eea72b35844f5cb4c39f1b250b5bcb86081aadd881ef20d"
+  },
+  {
+    "path": "tests/test_native_patches.py",
+    "sha256": "56b262d6143a290fbb293c6a7cb19ff7c0172690c2196f446012274cae135917"
+  },
+  {
+    "path": "tests/test_new_delft3d_extraction.py",
+    "sha256": "888c5afaade948393edf16764f24fa3583697478a4d5e69144c199564dc44f0f"
+  }
+]
